@@ -1,4 +1,4 @@
-# Number Converter
+# Basehifter
 
 Unified Python number base converter merging:
 - `Decimal-to-Hexa-Decimal`
